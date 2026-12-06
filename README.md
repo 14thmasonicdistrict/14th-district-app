@@ -1,16 +1,14 @@
-# 14th Masonic District App — Version 4
+# 14th Masonic District Mobile Hub — Version 4.1
 
-This package upgrades the app with approved 14th Masonic District artwork.
+This upgrade uses the **unchanged approved artwork** for the 14th Masonic District and adds the exact uploaded **NewRJBLogo.jpg** to the donation footer.
 
-Included:
-- index.html
-- manifest.webmanifest
-- sw.js
-- icon-192.png
-- icon-512.png
-- district-logo-main.png
-- line-art-faith-hope-charity.png
+## Deploy to existing GitHub Pages repository
 
-Important:
-- The footer currently includes a placeholder where the approved R&J Bardon circular logo can be inserted.
-- To place the actual R&J Bardon circular logo, upload the exact approved logo file and replace the placeholder in the footer markup.
+1. Extract the ZIP.
+2. Open https://github.com/nbolyard87/14th-district-app
+3. Choose Add file > Upload files and upload the *contents* of this folder to the repository root (the same level as index.html).
+4. Commit the changes. Keep .nojekyll if present. Do not change Settings > Pages.
+5. Open https://nbolyard87.github.io/14th-district-app/ and check the footer for the circular R&J Bardon logo.
+6. If the installed app shows an old version, close and reopen online; a force refresh in the browser may also help.
+
+No login or member data is used. The original District website is not modified.
