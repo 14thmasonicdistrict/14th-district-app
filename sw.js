@@ -1,4 +1,4 @@
-const CACHE = 'district-v4-1';
+const CACHE = 'district-v4-2';
 const APP_SHELL = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './district-logo-main.png', './line-art-faith-hope-charity.png', './NewRJBLogo.jpg'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(APP_SHELL)).then(() => self.skipWaiting()));
