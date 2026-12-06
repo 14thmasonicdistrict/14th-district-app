@@ -1,11 +1,21 @@
 {
- "name":"14th Masonic District of Ohio | Mobile Hub",
- "short_name":"14th District",
- "description":"A free mobile companion to the public district website",
- "start_url":"./",
- "scope":"./",
- "display":"standalone",
- "background_color":"#0b1e40",
- "theme_color":"#0b1e40",
- "icons":[{"src":"./icon-192.png","sizes":"192x192","type":"image/png","purpose":"any maskable"},{"src":"./icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}]
+  "name": "14th Masonic District of Ohio",
+  "short_name": "14th District",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b1e40",
+  "theme_color": "#0b1e40",
+  "description": "A mobile hub for the public resources of the 14th Masonic District of Ohio.",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
 }
