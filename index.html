@@ -35,6 +35,12 @@
 .welcome-logo-frame{margin:0 auto;display:inline-flex;align-items:center;justify-content:center;padding:7px;border-radius:50%;border:2px solid #e3bf78;box-shadow:0 0 0 6px #e3bf7815;background:#0a2244}.welcome-logo{width:min(42vw,190px);height:min(42vw,190px);max-width:190px;max-height:190px;border-radius:50%;display:block;object-fit:cover;background:#fff}.welcome-rule{color:#e3bf78;font-size:15px;letter-spacing:10px;margin:22px auto 14px}.welcome-kicker{font-size:10px;letter-spacing:2px;font-weight:800;color:#e3bf78;margin-bottom:8px}.welcome-sheet h2{color:#fff;font:500 36px Georgia,serif;margin:4px 0 15px}.welcome-intro{font-size:14px;color:#dee7f4;line-height:1.75;max-width:360px;margin:0 auto}.welcome-geography{font-size:10px;letter-spacing:1.4px;color:#d3b779;margin:18px auto 12px}.welcome-start{width:100%;max-width:360px;border:0;border-radius:12px;background:#e3bf78;color:#102643;padding:15px 20px;font-size:15px;font-weight:850;margin:7px 0 18px;display:inline-flex;justify-content:space-between;align-items:center}.welcome-donor{font-size:11px;line-height:1.7;color:#d9e1ee;margin:9px 0}.welcome-donor strong{color:#e3bf78}.welcome-small{font-size:10px;color:#aebcd0;margin:14px auto 0;max-width:300px;line-height:1.5}
 @media(min-width:650px){.tiles{grid-template-columns:repeat(3,1fr)}.mast{padding:28px 35px 38px}.main{padding:30px}.hero{padding-top:34px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* Version 4.3 donor information and mobile-friendly About section */
+.about-actions{display:flex;gap:10px;flex-wrap:wrap;position:relative;z-index:1}
+.cta-secondary{background:transparent;border:1px solid var(--navy);color:var(--navy)}
+#about{scroll-margin-top:16px}
+#about h2{font-size:23px;margin:7px 0 12px}
+#about p{max-width:none;position:relative;z-index:1}
 </style>
 </head>
 <body>
@@ -84,10 +90,16 @@
     </div>
   </section>
 
-  <section class="section banner">
-    <div class="eyebrow">About this app</div>
-    <p>This free mobile companion was created as a donation to the 14th Masonic District of Ohio. It does not replace the district website; it simply makes the public information easier to access on a phone.</p>
-    <button class="cta" id="aboutWelcome" type="button">View welcome screen</button>
+  <section class="section banner" id="about" aria-labelledby="about-title">
+    <div class="eyebrow">A gift to the District</div>
+    <h2 id="about-title">About This App</h2>
+    <p>The 14th Masonic District Mobile Hub is a free resource donated to the 14th Masonic District of Ohio by R&amp;J Bardon Printing &amp; Graphics, America’s Masonic Print Shop.</p>
+    <p>Built to make public District information easier to access on a phone, this app provides convenient links to the District calendar, lodges, <i>The Ashlar</i>, Masonic education, inspections, and officers. The District’s existing website remains the source for official updates.</p>
+    <p>There are no member accounts or private member records in this app. It is provided at no charge to the District and its members.</p>
+    <div class="about-actions">
+      <a class="cta" href="https://rjbardon.com/" target="_blank" rel="noopener noreferrer">Visit R&amp;J Bardon ↗</a>
+      <button class="cta cta-secondary" id="aboutWelcome" type="button">View welcome screen</button>
+    </div>
   </section>
 
   <section class="section" id="resources">
@@ -97,6 +109,7 @@
     <a class="rowlink" href="https://www.14thmasonicdistrict.org/submit-roster" target="_blank" rel="noopener noreferrer">Submit a lodge roster <span>↗</span></a>
     <a class="rowlink" href="https://www.14thmasonicdistrict.org/speakers-bureau" target="_blank" rel="noopener noreferrer">Speakers bureau <span>↗</span></a>
     <a class="rowlink" href="https://www.14thmasonicdistrict.org/how-to-join" target="_blank" rel="noopener noreferrer">How to join <span>↗</span></a>
+    <a class="rowlink" href="#about">About This App <span>↓</span></a>
     <button class="rowlink" id="installHelp" type="button" style="width:100%;background:white;text-align:left">Installation instructions <span>＋</span></button>
     <p class="fine">This independent portal links to district-managed public resources. Meeting times and locations may change; please verify against the official district website. No member data, login information, or private directory is collected.</p>
   </section>
