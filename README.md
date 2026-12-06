@@ -1,24 +1,27 @@
-# 14th Masonic District of Ohio — Navy & Gold Mobile Hub (Pilot)
+# 14th Masonic District Mobile Hub – Version 2
 
-A donation-ready static PWA prototype built as an independent link hub. It does **not** change the district website.
+A free, independent mobile portal for the 14th Masonic District, donated by R&J Bardon Printing & Graphics, America's Masonic Print Shop.
 
-## Publish free with GitHub Pages
-1. Create a GitHub repository, e.g. `14th-district-app`, preferably owned by the district.
-2. Upload **the contents of this folder** directly to the repository root (index.html must be at root).
-3. In Settings > Pages > Build and deployment choose Deploy from a branch; main; /(root).
-4. Open the resulting HTTPS URL (usually `https://YOURNAME.github.io/14th-district-app/`).
-5. On iPhone, use Safari > Share > Add to Home Screen. On Android, Chrome > menu > Install app/Add to Home Screen.
+## Upgrade existing GitHub Pages app
 
-## Features
-Navy/gold mobile design; tappable external links to district-owned pages and Google calendar; searchable 21-lodge names; install instructions; local offline caching for the app shell; R&J Bardon footer.
+Use repository https://github.com/nbolyard87/14th-district-app (do not create a new repository).
 
-## Important
-- The 14 mark is a typographic placeholder icon, **not** an official district emblem. Obtain district-approved artwork before replacing it.
-- All event/meeting information is managed on linked sites; opening those links needs internet access.
-- No authentication, member roster, notifications, or personal information storage.
-- The service worker caches only this app's own files, not district pages.
-- District leadership should approve the donation and footer attribution before public promotion.
-- R&J Bardon brand logo is **not** included because the approved original image was not supplied in this task. The footer uses text only and does not substitute a logo.
-- When adding files on GitHub Pages, keep the manifest/service worker paths relative as supplied.
+Upload all files in this package to the repository ROOT, replacing files with matching names:
+- index.html
+- manifest.webmanifest
+- sw.js
+- icon-192.png
+- icon-512.png
 
-Verified public website: https://www.14thmasonicdistrict.org/
+Do not create a new folder. Keep the existing `.nojekyll` and existing Settings > Pages (main, root) unchanged. After committing, check Actions for completed deployment. Refresh the app in Safari/Chrome. Installed PWA icon appearance may require removal and reinstallation because iOS can cache home-screen icon artwork.
+
+## What changes
+
+- Redesigned mobile layout, navy and gold
+- Searchable 21-lodge directory with city, public meeting information, address, directions and official verification links
+- Responsive resource tiles and better bottom navigation
+- Footer credit and R&J Bardon contact information
+- PWA manifest/icon path correction: repository uses root-level icons, not `icons/` folder
+- Refreshable offline app shell; external district links still require internet
+
+All lodge information is a snapshot checked December 2026; official directory is authoritative. No member database, authentication, or push notifications. The “14” icon is an intentionally neutral placeholder, not an official emblem. Obtain district leadership approval before public distribution.

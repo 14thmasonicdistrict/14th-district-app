@@ -1,24 +1,11 @@
 {
-  "name": "14th Masonic District of Ohio | Member Hub",
-  "short_name": "14th District",
-  "description": "Quick links to the 14th Masonic District of Ohio calendar, lodges, newsletters and education.",
-  "start_url": "./",
-  "scope": "./",
-  "display": "standalone",
-  "background_color": "#081b39",
-  "theme_color": "#081b39",
-  "icons": [
-    {
-      "src": "icons/icon-192.png",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any maskable"
-    },
-    {
-      "src": "icons/icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any maskable"
-    }
-  ]
+ "name":"14th Masonic District of Ohio | Mobile Hub",
+ "short_name":"14th District",
+ "description":"A free mobile companion to the public district website",
+ "start_url":"./",
+ "scope":"./",
+ "display":"standalone",
+ "background_color":"#0b1e40",
+ "theme_color":"#0b1e40",
+ "icons":[{"src":"./icon-192.png","sizes":"192x192","type":"image/png","purpose":"any maskable"},{"src":"./icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}]
 }
